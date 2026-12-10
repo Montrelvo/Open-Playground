@@ -1,0 +1,19 @@
+{
+  "name": "open-playground",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@babylonjs/core": "8.56.2",
+    "@babylonjs/loaders": "8.56.2",
+    "fflate": "0.8.2"
+  },
+  "devDependencies": {
+    "vite": "6.4.1"
+  }
+}
